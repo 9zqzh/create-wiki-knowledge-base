@@ -1,0 +1,17 @@
+# Obsidian
+.DS_Store
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/cache
+trash/
+
+# OS
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Git
+.git/
+
+# Node (if using any tooling)
+node_modules/
